@@ -1,0 +1,68 @@
+{
+  "site": "junglepalacebali",
+  "originalUrl": "https://junglepalacebali.com/",
+  "originalDomain": "junglepalacebali.com",
+  "siteType": "single-page",
+  "industry": "retreat-venue",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Simple Michael",
+    "allowed": [
+      "Simple Michael"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#937962",
+      "#6f7749"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 17
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": true,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#46 Tactile / Textural",
+    "supporting": [],
+    "layout": [
+      "#64 Full-Bleed Image",
+      "#62 Asymmetric Grid"
+    ],
+    "interaction": [
+      "#80 Parallax Storytelling",
+      "#59 Kinetic Typography",
+      "#72 Scroll-Triggered Animation"
+    ]
+  },
+  "notes": [
+    "User: gaps between tiles/images max 5px; no play/pause buttons; no numbers on slideshows/moving images.",
+    "Sticky header chosen so single-page anchor navigation always has the menu available; sections offset by --header-h.",
+    "Next config must keep images.unoptimized: true (no Vercel Image Optimization quota).",
+    "2026-12-11: user asked to redesign with grandecharte.co as the animation reference. Pinning allowed for the hero intro ONLY (pinSpacing reserved). Lenis smooth scroll; anchors go through lenis.scrollTo with header offset."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "site": "junglepalacebali",
+  "industry": "retreat-venue",
+  "style": { "primary": "#46 Tactile / Textural", "supporting": [], "layout": ["#45 Collage UI", "#64 Full-Bleed Image"], "interaction": ["#72 Scroll-Triggered Animation", "#39 Parallax Layering"] },
+  "fonts": ["Simple Michael"],
+  "palette": ["#937962", "#6f7749", "#f7f7f2", "#281f18"],
+  "hero": "full-bleed drone video of the palace, white palace logo, centred heading, torn brown brush-stroke edge rising from the bottom",
+  "sections": ["video hero with brush edge", "tilted polaroid stack on kraft brown", "cinematic letterbox film strip + palace illustration", "three tall photo panels with the original hand-drawn icons", "polaroid + map on kraft brown", "two-row scroll-drifting photo wall", "path that draws itself through three steps beside a portrait", "dark inquiry panel with aerial photo + form", "compact cream footer"],
+  "motifs": ["original brush-stroke paper edge", "tilted polaroid prints with white borders", "hand-drawn underline", "illustrated palace from the logo"],
+  "components": ["PolaroidStack", "FilmStrip", "DriftWall", "StepPath", "InquiryForm"],
+  "header": "sticky cream bar, palace logo + wordmark left, menu right",
+  "footer": "single cream band with logo, menu and credit"
+}
