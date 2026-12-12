@@ -10,3 +10,6 @@ next-env.d.ts
 *.tsbuildinfo
 assets-original/
 .vercel
+
+.vercel
+.env*
